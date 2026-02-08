@@ -1,0 +1,13 @@
+python-dotenv
+httpx
+langgraph
+langchain-core
+langchain-openai
+pydantic
+pyyaml
+streamlit
+
+
+
+
+

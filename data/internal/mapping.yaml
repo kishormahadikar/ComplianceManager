@@ -1,0 +1,62 @@
+#data/internal/mapping.yaml c:/Users/MrKishorMR/Desktop/Development/GenAi/hi.py/data/internal/mapping.yaml
+topics:
+  kyc:
+    policies:
+      - "kyc.required_identifiers"
+      - "kyc.refresh_interval_years"
+      - "kyc.high_risk_review_months"
+      - "consent.require_explicit_consent_for_data_sharing"
+    tests:
+      - "test_kyc_identifiers"
+      - "test_kyc_refresh_interval"
+      - "test_high_risk_review"
+      - "test_explicit_consent"
+
+  transaction_limits:
+    policies:
+      - "transaction_limits.daily_limit"
+      - "transaction_limits.upi_per_txn_limit"
+      - "transaction_limits.net_banking_per_txn_limit"
+      - "transaction_limits.atm_withdrawal_daily_limit"
+    tests:
+      - "test_transaction_limit"
+      - "test_upi_per_txn_limit"
+
+  upi:
+    policies:
+      - "upi.allowed_channels"
+      - "transaction_limits.upi_per_txn_limit"
+    tests:
+      - "test_upi_per_txn_limit"
+
+  net_banking:
+    policies:
+      - "net_banking.min_password_length"
+      - "net_banking.password_rotation_days"
+      - "transaction_limits.net_banking_per_txn_limit"
+    tests:
+      - "test_net_banking_password_length"
+
+  cards:
+    policies:
+      - "cards.pin_retry_limit"
+      - "cards.international_usage_default_disabled"
+      - "cards.contactless_default_limit"
+    tests:
+      - "test_card_pin_retry_limit"
+
+  loans:
+    policies:
+      - "loans.kfs_mandatory"
+      - "loans.cooling_off_days_personal_loans"
+      - "loans.aml_screening_before_disbursement"
+    tests: []
+
+  account_security:
+    policies:
+      - "account_security.failed_login_lockout_threshold"
+      - "account_security.lockout_duration_minutes"
+      - "account_security.sms_alerts_enabled"
+      - "account_security.email_alerts_enabled"
+    tests:
+      - "test_account_lockout_threshold"

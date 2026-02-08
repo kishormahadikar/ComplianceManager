@@ -1,0 +1,28 @@
+#data/internal/policy_docs/kyc_policy.txt c:/Users/MrKishorMR/Desktop/Development/GenAi/hi.py/data/internal/policy_docs/kyc_policy.txt
+Acme Bank – KYC and Customer Due Diligence Policy (Internal Extract)
+
+1. Customer Identification
+The bank shall collect and verify at least the following officially valid documents
+for all new retail customer onboarding:
+- Permanent Account Number (PAN)
+- Aadhaar number, where voluntarily provided by the customer
+
+Additional documents such as passport, voter ID card, and driving licence may be
+obtained depending on the risk profile and regulatory guidance.
+
+2. Periodic KYC Refresh
+For standard-risk customers, KYC information shall be refreshed at least once every
+5 years. For high-risk customers, KYC information shall be refreshed at least once
+every 12 months, or at more frequent intervals as required by internal risk
+assessment or regulatory expectations.
+
+3. CKYC and Central Registries
+Where applicable, the bank shall upload KYC records to the Central KYC Registry
+(CKYCR) in accordance with applicable RBI instructions and ensure that CKYC
+identifiers are referenced in the core banking system.
+
+4. Customer Consent and Data Sharing
+Customer data shall only be shared with third parties where there is a valid legal
+basis. The default position is that explicit, informed consent is obtained from
+the customer for any non-mandatory data sharing. Channels where explicit
+consent is not technically enforced shall be tracked as gaps for remediation.

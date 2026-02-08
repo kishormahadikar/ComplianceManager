@@ -1,0 +1,48 @@
+#data/internal/compliance_tests.yaml c:/Users/MrKishorMR/Desktop/Development/GenAi/hi.py/data/internal/compliance_tests.yaml
+tests:
+- id: test_kyc_identifiers
+  description: API enforces required KYC identifiers
+  field: kyc.required_identifiers
+  expected_contains:
+  - PAN
+  - Aadhaar
+  - OVD
+- id: test_kyc_refresh_interval
+  description: KYC refresh interval matches RBI requirements (2y high-risk, 10y low-risk)
+  field: kyc.refresh_interval_years
+  expected_max:
+    high_risk: 2
+    medium_risk: 8
+    default: 10
+- id: test_high_risk_review
+  description: High-risk KYC review at least annually
+  field: kyc.high_risk_review_months
+  expected_max: 6
+- id: test_data_retention_period
+  description: Customer data retained at least RBI-minimum after closure
+  field: data_retention.customer_data_years_after_closure
+  expected_min: 3
+- id: test_explicit_consent
+  description: Explicit consent required for data sharing
+  field: consent.require_explicit_consent_for_data_sharing
+  expected_value: true
+- id: test_transaction_limit
+  description: Daily transaction limit within RBI cap
+  field: transaction_limits.daily_limit
+  expected_max: 250000
+- id: test_upi_per_txn_limit
+  description: UPI per transaction limit within RBI cap
+  field: transaction_limits.upi_per_txn_limit
+  expected_max: 100000
+- id: test_net_banking_password_length
+  description: Net banking passwords have minimum length
+  field: net_banking.min_password_length
+  expected_min: 8
+- id: test_card_pin_retry_limit
+  description: Card PIN retry limit reasonable
+  field: cards.pin_retry_limit
+  expected_max: 5
+- id: test_account_lockout_threshold
+  description: Account lockout enabled after failed attempts
+  field: account_security.failed_login_lockout_threshold
+  expected_max: 10

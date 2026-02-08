@@ -1,0 +1,45 @@
+#data/internal/policy.yaml c:/Users/MrKishorMR/Desktop/Development/GenAi/hi.py/data/internal/policy.yaml
+kyc:
+  required_identifiers:
+  - PAN
+  - Aadhaar
+  - OVD
+  refresh_interval_years:
+    default: 10
+    high_risk: 2
+  high_risk_review_months: 6
+  video_kyc_enabled: true
+  ckyc_upload_enabled: true
+transaction_limits:
+  daily_limit: 250000
+  upi_per_txn_limit: 100000
+  net_banking_per_txn_limit: 200000
+  atm_withdrawal_daily_limit: 50000
+upi:
+  allowed_channels:
+  - mobile_app
+  risk_based_authentication: true
+  max_pending_collect_requests: 10
+net_banking:
+  min_password_length: 8
+  password_rotation_days: 90
+  device_binding_enabled: true
+cards:
+  pin_retry_limit: 3
+  international_usage_default_disabled: true
+  contactless_default_limit: 5000
+loans:
+  kfs_mandatory: true
+  cooling_off_days_personal_loans: 3
+  aml_screening_before_disbursement: true
+account_security:
+  failed_login_lockout_threshold: 5
+  lockout_duration_minutes: 30
+  sms_alerts_enabled: true
+  email_alerts_enabled: true
+data_retention:
+  customer_data_years_after_closure: 3
+consent:
+  require_explicit_consent_for_data_sharing: true
+refresh_interval_years:
+  medium_risk: 8

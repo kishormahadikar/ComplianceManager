@@ -1,0 +1,28 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+venv/
+ENV/
+
+# IDEs
+.idea/
+.vscode/
+
+# Project specific
+generated/
+data/rbi_index/
+data/rbi_documents/*.pdf
+data/policy_index/
+*.log
+verify_log.txt
+restore_files.py
+fix_encoding.py
+audit_imports.py
+verify_setup.py
+hi.py

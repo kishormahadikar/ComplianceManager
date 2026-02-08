@@ -1,0 +1,26 @@
+#data/internal/policy_docs/transaction_limits_policy.txt c:/Users/MrKishorMR/Desktop/Development/GenAi/hi.py/data/internal/policy_docs/transaction_limits_policy.txt
+Acme Bank – Digital Channel Transaction Limits (Internal Extract)
+
+1. Overall Limits
+The bank maintains an internal daily transaction limit per retail customer which
+is currently configured at INR 250,000 across all digital channels combined
+(UPI, net banking, cards, and ATM withdrawals).
+
+2. UPI Limit
+The standard per transaction limit for UPI is INR 100,000 per transaction, in
+line with prevailing NPCI and RBI guidance for most retail use cases, unless a
+lower limit is required based on risk assessment.
+
+3. Net Banking Limit
+For retail internet banking, the default per transaction limit is INR 200,000.
+Higher or lower limits may be configured for specific customer segments based
+on internal risk criteria and product design.
+
+4. ATM Withdrawal Limit
+Daily cash withdrawal through ATMs is capped at INR 50,000 per day per card,
+subject to card type and network rules.
+
+5. Monitoring and Exception Handling
+Breaches of configured limits triggered by system defects or manual overrides
+must be logged and reported to the operations and risk teams, with periodic
+review of root causes and corrective actions.
